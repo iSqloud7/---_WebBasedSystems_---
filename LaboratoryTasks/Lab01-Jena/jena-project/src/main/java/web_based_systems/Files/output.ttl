@@ -1,0 +1,35 @@
+<https://www.instagram.com/isqloud7>
+        <http://www.w3.org/2001/vcard-rdf/3.0#FN>
+                "Bla Bla" .
+
+<https://www.topics.org/web-based-systems>
+        <http://www.w3.org/2001/vcard-rdf/3.0#NICKNAME>
+                "WBS" .
+
+<https://www.countries.org/Macedonia>
+        <http://xmlns.com/foaf/0.1/member>
+                "Macedonian" .
+
+<https://www.organizations.org/FINKI>
+        <http://xmlns.com/foaf/0.1/focus>
+                "IT World" .
+
+<https://www.instagram.com/pupinoskii_>
+        <http://www.w3.org/2001/vcard-rdf/3.0#Country>
+                <https://www.countries.org/Macedonia>;
+        <http://www.w3.org/2001/vcard-rdf/3.0#EMAIL>
+                "ivanpupinoski03@gmail.com";
+        <http://www.w3.org/2001/vcard-rdf/3.0#FN>
+                "Ivan Pupinoski";
+        <http://www.w3.org/2001/vcard-rdf/3.0#NICKNAME>
+                "ivKeeX";
+        <http://www.w3.org/2001/vcard-rdf/3.0#ORG>
+                <https://www.organizations.org/FINKI>;
+        <http://xmlns.com/foaf/0.1/age>
+                "22"^^<http://www.w3.org/2001/XMLSchema#int>;
+        <http://xmlns.com/foaf/0.1/birthday>
+                "07.07.2003";
+        <http://xmlns.com/foaf/0.1/interest>
+                <https://www.topics.org/web-based-systems>;
+        <http://xmlns.com/foaf/0.1/knows>
+                <https://www.instagram.com/isqloud7> .
